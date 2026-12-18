@@ -38,7 +38,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "registry" / "focus-ecosystem.yaml"
 FRESHNESS = ROOT / "registry" / "freshness.json"
-UA = "Mozilla/5.0 (compatible; focus-ecosystem-freshness/1.0; +https://github.com/beau-finopsorg/focus-ecosystem)"
+UA = "Mozilla/5.0 (compatible; focus-ecosystem-freshness/1.0; +https://github.com/bnelford/focus-ecosystem)"
 TIMEOUT = 30
 MAX_SITEMAPS = 40
 SITEMAP_BUDGET_SECONDS = 60

@@ -2,18 +2,18 @@
 # FOCUS Ecosystem
 
 [![Unofficial community project](https://img.shields.io/badge/unofficial-community%20project-c5f24a?labelColor=0a0a0b)](DISCLAIMER.md)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbeau-finopsorg.github.io%2Ffocus-ecosystem%2F&label=site)](https://beau-finopsorg.github.io/focus-ecosystem/)
-[![Link check](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/link-check.yml/badge.svg)](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/link-check.yml)
-[![Weekly registry refresh](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/freshness.yml/badge.svg)](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/freshness.yml)
-[![Spec freshness](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/spec-version-watch.yml/badge.svg)](https://github.com/beau-finopsorg/focus-ecosystem/actions/workflows/spec-version-watch.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbnelford.github.io%2Ffocus%2Ffocus-ecosystem%2F&label=site)](https://bnelford.github.io/focus-ecosystem/)
+[![Link check](https://github.com/bnelford/focus-ecosystem/actions/workflows/link-check.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/link-check.yml)
+[![Weekly registry refresh](https://github.com/bnelford/focus-ecosystem/actions/workflows/freshness.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/freshness.yml)
+[![Spec freshness](https://github.com/bnelford/focus-ecosystem/actions/workflows/spec-version-watch.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/spec-version-watch.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-555)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-555)](LICENSE-DOCS)
-[![Last commit](https://img.shields.io/github/last-commit/beau-finopsorg/focus-ecosystem)](https://github.com/beau-finopsorg/focus-ecosystem/commits/main)
-[![Open issues](https://img.shields.io/github/issues/beau-finopsorg/focus-ecosystem)](https://github.com/beau-finopsorg/focus-ecosystem/issues)
+[![Last commit](https://img.shields.io/github/last-commit/bnelford/focus-ecosystem)](https://github.com/bnelford/focus-ecosystem/commits/main)
+[![Open issues](https://img.shields.io/github/issues/bnelford/focus-ecosystem)](https://github.com/bnelford/focus-ecosystem/issues)
 
 One index of everything around the FinOps Open Cost and Usage Specification (FOCUS): the spec, column and use case libraries, sandbox, validator, converters, tools, conformance program, and the data generators that publish FOCUS.
 
-FOCUS is an open specification that defines how technology billing data generators produce consistent cost and usage datasets. This repo links to that work. It does not host or modify the specification. It also hosts two unofficial community landscape pages on GitHub Pages at https://beau-finopsorg.github.io/focus-ecosystem/.
+FOCUS is an open specification that defines how technology billing data generators produce consistent cost and usage datasets. This repo links to that work. It does not host or modify the specification. It also hosts two unofficial community landscape pages on GitHub Pages at https://bnelford.github.io/focus-ecosystem/.
 
 Latest spec release: **v1.5**. Registry last verified: **{{VERIFIED}}**.
 
@@ -51,9 +51,9 @@ Unofficial community projects by Beau Nelford. They are not official FOCUS, FinO
 
 | Repo | Site | What it is |
 |---|---|---|
-| [focus-ecosystem](https://github.com/beau-finopsorg/focus-ecosystem) (this repo) | [Pages](https://beau-finopsorg.github.io/focus-ecosystem/) | This index, plus the ecosystem landscape and data generator readiness landscape pages. |
-| [focus-gap-analyses](https://github.com/beau-finopsorg/focus-gap-analyses) | [Pages](https://beau-finopsorg.github.io/focus-gap-analyses/) | Readiness scorecard and gap analyses of 98 data generators, based on public documentation only. Ratings are not certification results. |
-| [focus-tools](https://github.com/beau-finopsorg/focus-tools) | [Pages](https://beau-finopsorg.github.io/focus-tools/) | Schema maps (FOCUS 1.0 through 1.5) and reference architectures. |
+| [focus-ecosystem](https://github.com/bnelford/focus-ecosystem) (this repo) | [Pages](https://bnelford.github.io/focus-ecosystem/) | This index, plus the ecosystem landscape and data generator readiness landscape pages. |
+| [focus-gap-analyses](https://github.com/bnelford/focus-gap-analyses) | [Pages](https://bnelford.github.io/focus-gap-analyses/) | Readiness scorecard and gap analyses of 98 data generators, based on public documentation only. Ratings are not certification results. |
+| [focus-tools](https://github.com/bnelford/focus-tools) | [Pages](https://bnelford.github.io/focus-tools/) | Schema maps (FOCUS 1.0 through 1.5) and reference architectures. |
 
 ## Machine-readable registry
 
@@ -75,6 +75,6 @@ Linked projects keep their own licenses. The FOCUS specification is published un
 
 Names and marks belong to their owners. This repo is not an official publication. See the [project policies](https://lfprojects.org) for marks that belong to their owners.
 
-This is a personal and community project by Beau Nelford, FOCUS Technical Community Architect, acting in a personal and community capacity. It is not an official FOCUS, FinOps Foundation, or Linux Foundation publication. It links to other work and hosts unofficial community landscape pages. It does not host or change the specification, and it does not certify or endorse anything it links to. For feedback on the specification itself, use https://focus.finops.org/feedback/.
+This is a personal and community project by Beau Nelford. It is not an official FOCUS, FinOps Foundation, or Linux Foundation publication. It links to other work and hosts unofficial community landscape pages. It does not host or change the specification, and it does not certify or endorse anything it links to. For feedback on the specification itself, use https://focus.finops.org/feedback/.
 
 See [DISCLAIMER.md](DISCLAIMER.md).

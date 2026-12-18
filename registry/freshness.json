@@ -1,19 +1,19 @@
 {
   "checked": "2026-12-15",
   "links": {
-    "https://beau-finopsorg.github.io/focus-ecosystem/": {
+    "https://bnelford.github.io/focus-ecosystem/": {
       "hash": "5b1a557a7aec4172b7937116aacbdbfc09a443fff0492fd35cbca7f9e6caaee2",
       "source": "content-change",
       "tracking_since": "2026-12-15",
       "updated": "2026-12-14"
     },
-    "https://beau-finopsorg.github.io/focus-gap-analyses/": {
+    "https://bnelford.github.io/focus-gap-analyses/": {
       "hash": "2f4fe8c400913961d451e8445d42a6cff02937cac8f3c5dc97cba549c845816d",
       "source": "content-change",
       "tracking_since": "2026-12-15",
       "updated": "2026-12-14"
     },
-    "https://beau-finopsorg.github.io/focus-tools/": {
+    "https://bnelford.github.io/focus-tools/": {
       "hash": "f94b7d231e74d398c9acde759fe2e87b04a52dcf64555bcecac6e62cd8ee3183",
       "source": "content-change",
       "tracking_since": "2026-12-15",
@@ -277,11 +277,11 @@
       "source": "github",
       "updated": "2026-10-22"
     },
-    "https://github.com/beau-finopsorg/focus-gap-analyses": {
+    "https://github.com/bnelford/focus-gap-analyses": {
       "source": "github",
       "updated": "2026-12-14"
     },
-    "https://github.com/beau-finopsorg/focus-tools": {
+    "https://github.com/bnelford/focus-tools": {
       "source": "github",
       "updated": "2026-12-14"
     },
