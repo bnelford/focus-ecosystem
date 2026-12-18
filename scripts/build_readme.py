@@ -27,7 +27,7 @@ TEMPLATE = ROOT / "scripts" / "README.template.md"
 FRESHNESS = ROOT / "registry" / "freshness.json"
 PAGE = ROOT / "docs" / "focus-index.html"
 TWIN = ROOT / "docs" / "focus-index.md"
-PAGE_URL = "https://beau-finopsorg.github.io/focus-ecosystem/focus-index.html"
+PAGE_URL = "https://bnelford.github.io/focus-ecosystem/focus-index.html"
 MARK_START, MARK_END = "<!-- index:start -->", "<!-- index:end -->"
 PROVIDER_DIR = "https://focus.finops.org/docs/implementation/get-started/get-started-with-focus-datasets/"
 

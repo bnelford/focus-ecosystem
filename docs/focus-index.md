@@ -1,6 +1,6 @@
 ---
 title: "Resource index | Ecosystem | FOCUS community (unofficial)"
-url: "https://beau-finopsorg.github.io/focus-ecosystem/focus-index.html"
+url: "https://bnelford.github.io/focus-ecosystem/focus-index.html"
 description: "Every specification resource, tool, program, and data generator around FOCUS, with when each last changed."
 ---
 
@@ -110,8 +110,8 @@ Supporting utilities, requirements tooling, and AI access.
 | [focus_requirements_model_analyzer](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus_requirements_model_analyzer) | repo | Model and view FOCUS normative requirements. | 🟡 2026-06-06 |
 | [FOCUS_RM_Extraction](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_RM_Extraction) | repo | Extract and compare the Requirements Model for FOCUS development. | 🟢 2026-12-10 |
 | [focus-otel-semconv](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv) | repo | Community specification repository for a focus.* identifier registry (OpenTelemetry semantic conventions). Fork. | 🟢 2026-11-25 |
-| [focus-tools](https://github.com/beau-finopsorg/focus-tools) | repo | Unofficial community schema maps (FOCUS 1.0 through 1.5) and reference architectures. | 🟢 2026-12-14 |
-| [focus-tools (pages)](https://beau-finopsorg.github.io/focus-tools/) | site | Published site for the unofficial community schema maps and reference architectures. | 🟢 2026-12-14\* |
+| [focus-tools](https://github.com/bnelford/focus-tools) | repo | Unofficial community schema maps (FOCUS 1.0 through 1.5) and reference architectures. | 🟢 2026-12-14 |
+| [focus-tools (pages)](https://bnelford.github.io/focus-tools/) | site | Published site for the unofficial community schema maps and reference architectures. | 🟢 2026-12-14\* |
 
 ### Conformance and Governance
 
@@ -142,9 +142,9 @@ Who produces and consumes FOCUS, and how to start.
 | [FinOps Practitioners Adopting FOCUS](https://focus.finops.org/adoption/finops-practitioners/) | doc | Practitioner success stories. | 🟢 2026-12-09 |
 | [SaaS Vendors Adopting FOCUS](https://focus.finops.org/adoption/saas-vendors/) | doc | SaaS vendor adoption. | 🔴 2025-12-05 |
 | [FinOps Foundation FOCUS topic page](https://www.finops.org/topic/focus/) | site | FOCUS content on finops.org. | 🟢 2026-12-08 |
-| [focus-gap-analyses](https://github.com/beau-finopsorg/focus-gap-analyses) | repo | Unofficial community gap analyses of 99 data generators, based on public documentation only. Ratings are not certification results. | 🟢 2026-12-14 |
-| [focus-gap-analyses (pages)](https://beau-finopsorg.github.io/focus-gap-analyses/) | site | Readiness scorecard, by-company index, and HTML copies of the 99 unofficial community gap analyses. | 🟢 2026-12-14\* |
-| [focus-ecosystem (pages)](https://beau-finopsorg.github.io/focus-ecosystem/) | site | Unofficial community landscape pages: the FOCUS ecosystem landscape (adoption data retrieved 2026-12-13) and the data generator readiness landscape. Ratings are not certification results. | 🟢 2026-12-14\* |
+| [focus-gap-analyses](https://github.com/bnelford/focus-gap-analyses) | repo | Unofficial community gap analyses of 99 data generators, based on public documentation only. Ratings are not certification results. | 🟢 2026-12-14 |
+| [focus-gap-analyses (pages)](https://bnelford.github.io/focus-gap-analyses/) | site | Readiness scorecard, by-company index, and HTML copies of the 99 unofficial community gap analyses. | 🟢 2026-12-14\* |
+| [focus-ecosystem (pages)](https://bnelford.github.io/focus-ecosystem/) | site | Unofficial community landscape pages: the FOCUS ecosystem landscape (adoption data retrieved 2026-12-13) and the data generator readiness landscape. Ratings are not certification results. | 🟢 2026-12-14\* |
 
 ### Community
 
