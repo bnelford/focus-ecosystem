@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Ask a question or share an idea (Discussions)
-    url: https://github.com/beau-finopsorg/focus-ecosystem/discussions
+    url: https://github.com/bnelford/focus-ecosystem/discussions
     about: Questions and ideas about this community index. Use an issue form for a concrete entry fix.
   - name: Feedback on the specification itself
     url: https://focus.finops.org/feedback/

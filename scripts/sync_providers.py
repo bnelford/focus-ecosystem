@@ -23,7 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "registry" / "focus-ecosystem.yaml"
 DIRECTORY = "https://focus.finops.org/docs/implementation/get-started/get-started-with-focus-datasets/"
-UA = "Mozilla/5.0 (compatible; focus-ecosystem-sync/1.0; +https://github.com/beau-finopsorg/focus-ecosystem)"
+UA = "Mozilla/5.0 (compatible; focus-ecosystem-sync/1.0; +https://github.com/bnelford/focus-ecosystem)"
 # Refuse to sync if the directory suddenly lists far fewer providers, which means the page layout changed.
 MIN_KEPT = 0.8
 
