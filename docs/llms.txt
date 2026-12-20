@@ -1,6 +1,6 @@
 # FOCUS ecosystem (unofficial)
 
-> Unofficial community landscape views of the FinOps Open Cost and Usage Specification (FOCUS) ecosystem: who produces, consumes, and supports FOCUS data. An unofficial community project by Beau Nelford, acting in a personal and community capacity. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication; the published specification at https://focus.finops.org is authoritative.
+> Unofficial community landscape views of the FinOps Open Cost and Usage Specification (FOCUS) ecosystem: who produces, consumes, and supports FOCUS data. An unofficial community project by Beau Nelford. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication; the published specification at https://focus.finops.org is authoritative.
 
 The home page is also available as Markdown at https://bnelford.github.io/focus-ecosystem/index.md. The structured data behind the landscapes is the YAML registry in the GitHub repository.
 
