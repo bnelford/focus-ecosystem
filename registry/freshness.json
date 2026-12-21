@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "links": {
     "https://bnelford.github.io/focus-ecosystem/": {
       "hash": "5b1a557a7aec4172b7937116aacbdbfc09a443fff0492fd35cbca7f9e6caaee2",
@@ -14,10 +14,9 @@
       "updated": "2026-12-14"
     },
     "https://bnelford.github.io/focus-tools/": {
-      "hash": "f94b7d231e74d398c9acde759fe2e87b04a52dcf64555bcecac6e62cd8ee3183",
+      "hash": "f2539c5ed625cc557800b9b2ba54c51603f2d1839c394eafd1743177bfe87760",
       "source": "content-change",
-      "tracking_since": "2026-12-15",
-      "updated": "2026-12-14"
+      "updated": "2026-12-21"
     },
     "https://cloud.ibm.com/docs/apis/enterprise-apis/resource-usage-reports#get-a-focus-report-for-an-enterprise": {
       "hash": "346d857cf4bfa3805ac063455e91528c09d4c7278d8db39ba216739f7c9258ff",
@@ -25,10 +24,9 @@
       "updated": "2026-09-17"
     },
     "https://developers.cloudflare.com/api/resources/billing/": {
-      "hash": "27690478517849dfb83ced89ce3ca14dc03a709901baa8c2040e745a9c2bc72b",
+      "hash": "69f1cac8e5887a1762141faffe00e575eb27eff248a5a77fbfd6c945c9f1d6dc",
       "source": "content-change",
-      "tracking_since": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-21"
     },
     "https://docs.aws.amazon.com/cur/latest/userguide/dataexports-create-standard.html": {
       "hash": "bdd633aad04ea3d5a6c5b355e3af781c1b44d2f137a5a3bb0fcd44a7cb53e714",
@@ -43,9 +41,9 @@
       "updated": "2026-12-11"
     },
     "https://docs.coreweave.com/billing/focus-export-api": {
-      "hash": "ac087c3eb8179b9063111db392fbb498e71631969ffe184e852056f4c2e43d64",
+      "hash": "b3f10f0e255bf1e8bd8536b090ff7934e1f81a44d2686989d9071e771dd6ddd0",
       "source": "page-metadata",
-      "updated": "2026-12-14"
+      "updated": "2026-12-17"
     },
     "https://docs.magalu.cloud/docs/finops/bss/billing-info/focus-invoice": {
       "hash": "98975851ba86465415723e946fb26388c450d3d8fa4e75813fc0ab0e0a273c09",
@@ -53,7 +51,7 @@
       "tracking_since": "2026-12-11"
     },
     "https://docs.nebius.com/signup-billing/usage/export": {
-      "hash": "534231c23fab275809ae662dfe4cf7a20708c5ca7a299c0e35f8cff117ca73f8",
+      "hash": "a10fcce2eeb407d5cd7d521a19b0e8be763d57d2d8bcd7dd2d1ee7147b30a84f",
       "source": "page-metadata",
       "updated": "2026-12-08"
     },
@@ -68,7 +66,7 @@
       "tracking_since": "2026-11-21"
     },
     "https://docs.pinecone.io/admin/billing/download-usage-report": {
-      "hash": "a4564ed24b28938f03a7304f3f03fe5014c3359248364ad3715d6ffd760a8afb",
+      "hash": "f86982fc801b1c78c822180a92c96ffda401ea964fcbe94781ef44b02c4d0790",
       "source": "page-metadata",
       "updated": "2026-12-12"
     },
@@ -78,10 +76,9 @@
       "tracking_since": "2026-11-21"
     },
     "https://docs.stackit.cloud/platform/cost-and-billing/focus/": {
-      "hash": "48dd2f710c35425e6c3a4b313f24ea4e233fcaa1e2eb915bf5c2e9f5a2f8bc30",
+      "hash": "88a0319b597e082edff4dcbfa0dd6dd3802998702c61273216863e3dcfc96a12",
       "source": "content-change",
-      "tracking_since": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-21"
     },
     "https://focus.finops.org/": {
       "hash": "c98e6b5dd3335a2a635bfc19cb01acffdbd234f400dce6eeac0d204f5a2ddb1a",
@@ -114,9 +111,9 @@
       "updated": "2026-12-09"
     },
     "https://focus.finops.org/contribute/": {
-      "hash": "9533669404440a2b9fc195dc26ffa2a57e59742efb8d107e5819e5948cf225ea",
+      "hash": "6a2c5a8d219191218812ffc49eba6b41feeb427afc88a6f25cadb7da1f930892",
       "source": "sitemap",
-      "updated": "2026-04-10"
+      "updated": "2026-12-16"
     },
     "https://focus.finops.org/docs/column-library/": {
       "hash": "139218ebb3beb7275a1162e6318afc6697d63bf040e73cbee56cee81b69549ab",
@@ -194,10 +191,9 @@
       "updated": "2026-07-31"
     },
     "https://focus.finops.org/docs/use-cases/v1-4/allocate-multi-currency-charges-per-application-2/": {
-      "hash": "1ce23f127fd31590dc08bd017a5a2d01e376570d0cf44b5a984713f918b75eb0",
+      "hash": "ecd5427e5ad4712ea862b07a832f38d9378490ea7661b7cd281931931ef6e56b",
       "source": "content-change",
-      "tracking_since": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-21"
     },
     "https://focus.finops.org/faqs/": {
       "hash": "b2ee75177c359aeb2d7c6bc9c69bf98d46df0a57dc43a1ebe3072ce1be7e43b8",
@@ -263,7 +259,7 @@
     },
     "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec": {
       "source": "github",
-      "updated": "2026-12-08"
+      "updated": "2026-12-17"
     },
     "https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv": {
       "source": "github",
@@ -275,15 +271,15 @@
     },
     "https://github.com/FinOps-Open-Cost-and-Usage-Spec/foundation": {
       "source": "github",
-      "updated": "2026-10-22"
+      "updated": "2026-12-17"
     },
     "https://github.com/bnelford/focus-gap-analyses": {
       "source": "github",
-      "updated": "2026-12-14"
+      "updated": "2026-12-20"
     },
     "https://github.com/bnelford/focus-tools": {
       "source": "github",
-      "updated": "2026-12-14"
+      "updated": "2026-12-20"
     },
     "https://github.com/databricks-solutions/cloud-infra-costs/tree/main/focus": {
       "source": "github",
@@ -314,17 +310,17 @@
       "updated": "2026-12-09"
     },
     "https://grafana.com/docs/grafana-cloud/cost-management-and-billing/focus/": {
-      "hash": "021949854ce027652d1e2790e5f53fd73984181b1cff7c471d3138a597717cc1",
+      "hash": "8aaebed61ab1f0170c157ba18010827e5681fab4c5aea2b469e46ab0ea251bad",
       "source": "content-change",
-      "tracking_since": "2026-11-21"
+      "updated": "2026-12-21"
     },
     "https://intl.cloud.tencent.com/document/product/555/67495": {
-      "hash": "c953e0d20c11432c6a81b80ba8ac7b1b2572e60732d90df3d83b54d0868815e7",
+      "hash": "26151cd643ed8f3ad417d9680cba64ca8fb2532cc6a854f184e9f0c7ac27b6eb",
       "source": "content-change",
-      "updated": "2026-12-15"
+      "updated": "2026-12-21"
     },
     "https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-export-acm-data": {
-      "hash": "b1ee0bfefbf07b472debf91b7de197b4e450bb738461832366bc905945888b82",
+      "hash": "f07c8499daf9f181da21d7f4663f0c33aaccd5c9aafab7c0485ad5c170783441",
       "source": "page-metadata",
       "updated": "2025-06-26"
     },
@@ -347,9 +343,9 @@
       "tracking_since": "2026-11-21"
     },
     "https://vercel.com/docs/rest-api/billing/list-focus-billing-charges": {
-      "hash": "fb5cc39692c693f839019f34d0427db3f11f552d725b793065faff162090f0f6",
-      "source": "sitemap",
-      "updated": "2026-12-03"
+      "hash": "bedcda8c48870cfd335dc2083f7c789a4fba29703ee7591f338f860f9e94612b",
+      "source": "content-change",
+      "updated": "2026-12-21"
     },
     "https://www.alibabacloud.com/help/en/user-center/user-guide/export-alibaba-cloud-standard-billing-focus": {
       "hash": "2c3d531a35ea4266a05a87b3031dee81442f3cfc48ec1fe58eef8062a62568b3",
@@ -362,7 +358,7 @@
       "updated": "2026-09-01"
     },
     "https://www.finops.org/insights/focus-sandbox/": {
-      "hash": "cc713faad0f42d536f0571a4d9cc0c15b7c791d94c17f224a2f71a34afa206d9",
+      "hash": "c3c41b5702c4b2d6797b95d497d77bc21e8848242df1b3aa1a9d14340e2db839",
       "source": "page-metadata",
       "updated": "2026-12-07"
     },

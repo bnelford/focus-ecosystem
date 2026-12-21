@@ -31,7 +31,7 @@ Latest spec release: **v1.5**. Registry last verified: **2026-12-11**.
 
 ## Index
 
-**Updated** shows when the linked resource itself last changed, checked weekly (last check: **2026-12-15**).
+**Updated** shows when the linked resource itself last changed, checked weekly (last check: **2026-12-21**).
 
 🟢 within 90 days · 🟡 within a year · 🔴 over a year · ⚪ the source publishes no date and has not changed since tracking began
 
@@ -51,7 +51,7 @@ The normative FOCUS specification, its releases, and its source.
 | [FOCUS Specification v1.0](https://focus.finops.org/docs/specification/v1-0/) | doc | First general availability release. 43 columns. | 🔴 2024-06-14 |
 | [FOCUS Specification v0.5](https://focus.finops.org/docs/specification/v0-5/) | doc | Pre-GA release. 21 columns. | 🔴 2024-05-12 |
 | [FOCUS 1.5 Release Overview](https://focus.finops.org/focus-1-5-release-scope/) | doc | What the 1.5 release covers, including AI token billing labels, requester attribution, and a preview SKU Price dataset. | 🟢 2026-12-09 |
-| [FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec) | repo | Source of the specification. Active development happens on the working_draft branch. | 🟢 2026-12-08 |
+| [FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec) | repo | Source of the specification. Active development happens on the working_draft branch. | 🟢 2026-12-17 |
 | [FOCUS v1.4 PDF](https://focus.finops.org/wp-content/uploads/2026/06/FOCUS_spec-v1_4.pdf) | doc | Published PDF of v1.4. | 🟡 2026-06-05 |
 | [FOCUS v1.3 PDF](https://focus.finops.org/wp-content/uploads/2025/12/FOCUS_spec-v1_3.pdf) | doc | Published PDF of v1.3. | 🔴 2025-12-09 |
 | [FOCUS v1.2 PDF](https://focus.finops.org/wp-content/uploads/2025/05/FOCUS-spec-v1_2.pdf) | doc | Published PDF of v1.2. | 🔴 2025-05-30 |
@@ -73,7 +73,7 @@ FinOps scenarios with SQL queries written against FOCUS columns.
 | Name | Type | Description | Updated |
 |---|---|---|---|
 | [Use Case Library (spec section)](https://focus.finops.org/docs/specification/v1-2/sections/use-case-library/) | doc | Use cases organized by persona and capability. Individual use cases live under /docs/use-cases/<version>/<slug>/ and number 100+. | ⚪ Not dated |
-| [Example use case page (v1.4)](https://focus.finops.org/docs/use-cases/v1-4/allocate-multi-currency-charges-per-application-2/) | doc | Shows the per-use-case page format with linked columns, personas, and SQL. | 🟢 2026-12-11\* |
+| [Example use case page (v1.4)](https://focus.finops.org/docs/use-cases/v1-4/allocate-multi-currency-charges-per-application-2/) | doc | Shows the per-use-case page format with linked columns, personas, and SQL. | 🟢 2026-12-21\* |
 
 ### Sandbox and Sample Data
 
@@ -119,8 +119,8 @@ Supporting utilities, requirements tooling, and AI access.
 | [focus_requirements_model_analyzer](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus_requirements_model_analyzer) | repo | Model and view FOCUS normative requirements. | 🟡 2026-06-06 |
 | [FOCUS_RM_Extraction](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_RM_Extraction) | repo | Extract and compare the Requirements Model for FOCUS development. | 🟢 2026-12-10 |
 | [focus-otel-semconv](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv) | repo | Community specification repository for a focus.* identifier registry (OpenTelemetry semantic conventions). Fork. | 🟢 2026-11-25 |
-| [focus-tools](https://github.com/bnelford/focus-tools) | repo | Unofficial community schema maps (FOCUS 1.0 through 1.5) and reference architectures. | 🟢 2026-12-14 |
-| [focus-tools (pages)](https://bnelford.github.io/focus-tools/) | site | Published site for the unofficial community schema maps and reference architectures. | 🟢 2026-12-14\* |
+| [focus-tools](https://github.com/bnelford/focus-tools) | repo | Unofficial community schema maps (FOCUS 1.0 through 1.5) and reference architectures. | 🟢 2026-12-20 |
+| [focus-tools (pages)](https://bnelford.github.io/focus-tools/) | site | Published site for the unofficial community schema maps and reference architectures. | 🟢 2026-12-21\* |
 
 ### Conformance and Governance
 
@@ -130,9 +130,9 @@ Certification, project charter, and contribution mechanics.
 |---|---|---|---|
 | [Certified FOCUS Conformance Program](https://focus.finops.org/certified-focus-program/) | program | Certification guide, branding rules, and requirements for data providers. | 🟢 2026-12-09 |
 | [FinOps Certified FOCUS Conformant (requirements)](https://www.finops.org/certification-for-organizations/finops-certified-focus-conformant/) | program | Steps to certify, including sample data and the validator run. | 🟡 2026-09-01 |
-| [foundation (FOCUS)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/foundation) | repo | FOCUS project charter and legal documentation, including the membership agreement package. | 🟢 2026-10-22 |
+| [foundation (FOCUS)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/foundation) | repo | FOCUS project charter and legal documentation, including the membership agreement package. | 🟢 2026-12-17 |
 | [EasyCLA](https://github.com/FinOps-Open-Cost-and-Usage-Spec/EasyCLA) | repo | Setup for EasyCLA, which manages specification membership signatures. | 🔴 2025-06-24 |
-| [Become a Contributor](https://focus.finops.org/contribute/) | doc | How to join FOCUS working groups and contribute. | 🟡 2026-04-10 |
+| [Become a Contributor](https://focus.finops.org/contribute/) | doc | How to join FOCUS working groups and contribute. | 🟢 2026-12-16 |
 
 ### Adoption and Guides
 
@@ -151,7 +151,7 @@ Who produces and consumes FOCUS, and how to start.
 | [FinOps Practitioners Adopting FOCUS](https://focus.finops.org/adoption/finops-practitioners/) | doc | Practitioner success stories. | 🟢 2026-12-09 |
 | [SaaS Vendors Adopting FOCUS](https://focus.finops.org/adoption/saas-vendors/) | doc | SaaS vendor adoption. | 🔴 2025-12-05 |
 | [FinOps Foundation FOCUS topic page](https://www.finops.org/topic/focus/) | site | FOCUS content on finops.org. | 🟢 2026-12-08 |
-| [focus-gap-analyses](https://github.com/bnelford/focus-gap-analyses) | repo | Unofficial community gap analyses of 99 data generators, based on public documentation only. Ratings are not certification results. | 🟢 2026-12-14 |
+| [focus-gap-analyses](https://github.com/bnelford/focus-gap-analyses) | repo | Unofficial community gap analyses of 99 data generators, based on public documentation only. Ratings are not certification results. | 🟢 2026-12-20 |
 | [focus-gap-analyses (pages)](https://bnelford.github.io/focus-gap-analyses/) | site | Readiness scorecard, by-company index, and HTML copies of the 99 unofficial community gap analyses. | 🟢 2026-12-14\* |
 | [focus-ecosystem (pages)](https://bnelford.github.io/focus-ecosystem/) | site | Unofficial community landscape pages: the FOCUS ecosystem landscape (adoption data retrieved 2026-12-13) and the data generator readiness landscape. Ratings are not certification results. | 🟢 2026-12-14\* |
 
@@ -171,13 +171,13 @@ Providers listed in the [FOCUS provider directory](https://focus.finops.org/docs
 |---|---|---|
 | Alibaba Cloud | [Link](https://www.alibabacloud.com/help/en/user-center/user-guide/export-alibaba-cloud-standard-billing-focus) | ⚪ Not dated |
 | AWS | [Link](https://docs.aws.amazon.com/cur/latest/userguide/dataexports-create-standard.html) | 🟢 2026-12-11\* |
-| Cloudflare | [Link](https://developers.cloudflare.com/api/resources/billing/) | 🟢 2026-12-11\* |
-| CoreWeave | [Link](https://docs.coreweave.com/billing/focus-export-api) | 🟢 2026-12-14 |
+| Cloudflare | [Link](https://developers.cloudflare.com/api/resources/billing/) | 🟢 2026-12-21\* |
+| CoreWeave | [Link](https://docs.coreweave.com/billing/focus-export-api) | 🟢 2026-12-17 |
 | Databricks | [Link](https://github.com/databricks-solutions/cloud-infra-costs/tree/main/focus) | 🟢 2026-10-30 |
 | Google Cloud | [Link](https://docs.cloud.google.com/billing/docs/how-to/export-data-bigquery-focus-setup) | 🟢 2026-12-11\* |
-| Grafana Cloud | [Link](https://grafana.com/docs/grafana-cloud/cost-management-and-billing/focus/) | ⚪ Not dated |
+| Grafana Cloud | [Link](https://grafana.com/docs/grafana-cloud/cost-management-and-billing/focus/) | 🟢 2026-12-21\* |
 | Huawei Cloud | [Link](https://support.huaweicloud.com/intl/en-us/usermanual-cost/costcenter_000002_03_07.html) | ⚪ Not dated |
-| IBM Cloud | [Link](https://cloud.ibm.com/docs/apis/enterprise-apis/resource-usage-reports#get-a-focus-report-for-an-enterprise) | 🟢 2026-09-17 |
+| IBM Cloud | [Link](https://cloud.ibm.com/docs/apis/enterprise-apis/resource-usage-reports#get-a-focus-report-for-an-enterprise) | 🟡 2026-09-17 |
 | Magalu Cloud | [Link](https://docs.magalu.cloud/docs/finops/bss/billing-info/focus-invoice) | ⚪ Not dated |
 | Microsoft Azure | [Link](https://learn.microsoft.com/azure/cost-management-billing/costs/tutorial-export-acm-data) | 🔴 2025-06-26 |
 | MongoDB | [Link](https://www.mongodb.com/products/updates/now-ga-mongodb-atlas-support-for-focus-v1-3-cost-and-usage-reports/) | ⚪ Not dated |
@@ -187,9 +187,9 @@ Providers listed in the [FOCUS provider directory](https://focus.finops.org/docs
 | Pinecone | [Link](https://docs.pinecone.io/admin/billing/download-usage-report) | 🟢 2026-12-12 |
 | Redis | [Link](https://redis.io/docs/latest/operate/rc/api/examples/generate-cost-report/) | 🟢 2026-09-25 |
 | Snowflake | [Link](https://docs.snowflake.com/en/sql-reference/billing/focus_cost_usage_v1_3) | ⚪ Not dated |
-| STACKIT | [Link](https://docs.stackit.cloud/platform/cost-and-billing/focus/) | 🟢 2026-12-11\* |
-| Tencent Cloud | [Link](https://intl.cloud.tencent.com/document/product/555/67495) | 🟢 2026-12-15\* |
-| Vercel | [Link](https://vercel.com/docs/rest-api/billing/list-focus-billing-charges) | 🟢 2026-12-03 |
+| STACKIT | [Link](https://docs.stackit.cloud/platform/cost-and-billing/focus/) | 🟢 2026-12-21\* |
+| Tencent Cloud | [Link](https://intl.cloud.tencent.com/document/product/555/67495) | 🟢 2026-12-21\* |
+| Vercel | [Link](https://vercel.com/docs/rest-api/billing/list-focus-billing-charges) | 🟢 2026-12-21\* |
 
 ## GitHub organizations
 
