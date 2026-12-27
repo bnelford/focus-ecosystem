@@ -15,7 +15,7 @@ Latest spec release: **v1.5**. Registry last verified: **2026-12-11**. Links las
 | If you want to | Go to |
 |---|---|
 | Understand FOCUS | [What is FOCUS?](https://focus.finops.org/what-is-focus/) |
-| Look up a column | [Column Library](https://focus.finops.org/docs/column-library/) |
+| Look up a column | [Column Library](https://focus.finops.org/docs/column-library/), or the unofficial [offline column search](https://bnelford.github.io/focus-ecosystem/focus-columns.html) |
 | Try queries on real data | [FOCUS Sandbox](https://focus.finops.org/sandbox/) |
 | Check a dataset | [focus_validator](https://github.com/finopsfoundation/focus_validator) |
 | Convert billing data | [focus_converters](https://github.com/finopsfoundation/focus_converters) |

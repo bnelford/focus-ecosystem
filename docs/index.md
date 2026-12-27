@@ -11,7 +11,7 @@ _Community index._
 One unofficial index of everything around the FinOps Open Cost and Usage Specification (FOCUS), plus landscape views of who publishes and uses it. The specification itself is at [focus.finops.org](https://focus.finops.org).
 
 - [Resource index](https://bnelford.github.io/focus-ecosystem/focus-index.html): The specification, libraries, sandbox, validator, converters, tools, conformance program, and the data generators that publish FOCUS, with when each last changed. Checked weekly.
-
+- [Column search](https://bnelford.github.io/focus-ecosystem/focus-columns.html): Every column in the latest FOCUS release, searchable by name, meaning, allowed value, or requirement. Works offline.
 - [Ecosystem landscape](https://bnelford.github.io/focus-ecosystem/focus-landscape.html): Data generators, hybrid tooling, and consumer tools, with adoption status sourced from focus.finops.org. Adoption data retrieved 2026-12-13.
 - [Readiness landscape](https://bnelford.github.io/focus-ecosystem/FOCUS-Readiness-Landscape.html): The data generator landscape, shaded by the published readiness levels: official certification and Supported status, plus community readings of public documentation.
 

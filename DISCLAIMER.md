@@ -1,6 +1,6 @@
 # Disclaimer
 
-This repo is a link index. It points to other people's work about the FinOps Open Cost and Usage Specification (FOCUS). It does not host, copy, or change the specification or any official documentation.
+This repo is a link index. It points to other people's work about the FinOps Open Cost and Usage Specification (FOCUS). It does not change the specification or any official documentation. The one part it copies is the specification's column definitions, for the offline column search page. Their wording is unchanged, and they may be behind the published version.
 
 - It is a personal and community project by Beau Nelford.
 - It is not an official FOCUS, FinOps Foundation, or Linux Foundation publication. It does not state a project position and does not certify or endorse anything it links to.

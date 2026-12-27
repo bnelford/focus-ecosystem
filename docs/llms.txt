@@ -7,6 +7,7 @@ The home page is also available as Markdown at https://bnelford.github.io/focus-
 ## Index
 
 - [Resource index](https://bnelford.github.io/focus-ecosystem/focus-index.html): Every specification resource, tool, program, and data generator around FOCUS, with when each last changed. Markdown: https://bnelford.github.io/focus-ecosystem/focus-index.md
+- [Column search](https://bnelford.github.io/focus-ecosystem/focus-columns.html): Search every column in the latest FOCUS release. The page needs JavaScript; use the JSON under Data instead.
 
 ## Landscapes
 
@@ -16,6 +17,7 @@ The home page is also available as Markdown at https://bnelford.github.io/focus-
 ## Data
 
 - [YAML registry](https://raw.githubusercontent.com/bnelford/focus-ecosystem/main/registry/focus-ecosystem.yaml): The machine-readable index of specification resources, tools, and programs.
+- [Column definitions](https://bnelford.github.io/focus-ecosystem/data/columns.json): Every column in the latest FOCUS release as JSON, with its description, constraints, allowed values, and requirements. Text from the FOCUS specification, CC BY 4.0.
 
 ## Optional
 

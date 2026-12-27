@@ -21,4 +21,4 @@ The `providers` list is synced weekly from the [FOCUS provider directory](https:
 
 ## When the spec ships a release
 
-Update the version line in `scripts/README.template.md`, add the new `spec-site-vX-Y` entry and its PDF if published, and refresh counts in the descriptions.
+Update the version line in `scripts/README.template.md`, add the new `spec-site-vX-Y` entry and its PDF if published, and refresh counts in the descriptions. Then run `python3 scripts/build_columns.py vX.Y` to update the column search data. Do not edit `docs/data/columns.json` by hand.

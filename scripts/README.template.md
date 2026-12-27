@@ -13,7 +13,7 @@
 
 One index of everything around the FinOps Open Cost and Usage Specification (FOCUS): the spec, column and use case libraries, sandbox, validator, converters, tools, conformance program, and the data generators that publish FOCUS.
 
-FOCUS is an open specification that defines how technology billing data generators produce consistent cost and usage datasets. This repo links to that work. It does not host or modify the specification. It also hosts two unofficial community landscape pages on GitHub Pages at https://bnelford.github.io/focus-ecosystem/.
+FOCUS is an open specification that defines how technology billing data generators produce consistent cost and usage datasets. This repo links to that work. It also hosts an offline column search, which republishes the specification's column definitions unchanged under CC BY 4.0, and two unofficial community landscape pages. They are on GitHub Pages at https://bnelford.github.io/focus-ecosystem/.
 
 Latest spec release: **v1.5**. Registry last verified: **{{VERIFIED}}**.
 
@@ -22,7 +22,7 @@ Latest spec release: **v1.5**. Registry last verified: **{{VERIFIED}}**.
 | If you want to | Go to |
 |---|---|
 | Understand FOCUS | [What is FOCUS?](https://focus.finops.org/what-is-focus/) |
-| Look up a column | [Column Library](https://focus.finops.org/docs/column-library/) |
+| Look up a column | [Column Library](https://focus.finops.org/docs/column-library/), or the unofficial [offline column search](https://bnelford.github.io/focus-ecosystem/focus-columns.html) |
 | Try queries on real data | [FOCUS Sandbox](https://focus.finops.org/sandbox/) |
 | Check a dataset | [focus_validator](https://github.com/finopsfoundation/focus_validator) |
 | Convert billing data | [focus_converters](https://github.com/finopsfoundation/focus_converters) |
@@ -51,7 +51,7 @@ Unofficial community projects by Beau Nelford. They are not official FOCUS, FinO
 
 | Repo | Site | What it is |
 |---|---|---|
-| [focus-ecosystem](https://github.com/bnelford/focus-ecosystem) (this repo) | [Pages](https://bnelford.github.io/focus-ecosystem/) | This index, plus the ecosystem landscape and data generator readiness landscape pages. |
+| [focus-ecosystem](https://github.com/bnelford/focus-ecosystem) (this repo) | [Pages](https://bnelford.github.io/focus-ecosystem/) | This index, plus column search and the ecosystem landscape and data generator readiness landscape pages. |
 | [focus-gap-analyses](https://github.com/bnelford/focus-gap-analyses) | [Pages](https://bnelford.github.io/focus-gap-analyses/) | Readiness scorecard and gap analyses of 98 data generators, based on public documentation only. Ratings are not certification results. |
 | [focus-tools](https://github.com/bnelford/focus-tools) | [Pages](https://bnelford.github.io/focus-tools/) | Schema maps (FOCUS 1.0 through 1.5) and reference architectures. |
 
@@ -75,6 +75,6 @@ Linked projects keep their own licenses. The FOCUS specification is published un
 
 Names and marks belong to their owners. This repo is not an official publication. See the [project policies](https://lfprojects.org) for marks that belong to their owners.
 
-This is a personal and community project by Beau Nelford. It is not an official FOCUS, FinOps Foundation, or Linux Foundation publication. It links to other work and hosts unofficial community landscape pages. It does not host or change the specification, and it does not certify or endorse anything it links to. For feedback on the specification itself, use https://focus.finops.org/feedback/.
+This is a personal and community project by Beau Nelford. It is not an official FOCUS, FinOps Foundation, or Linux Foundation publication. It links to other work, republishes the specification's column definitions unchanged, and hosts unofficial community landscape pages. It does not change the specification, and it does not certify or endorse anything it links to. For feedback on the specification itself, use https://focus.finops.org/feedback/.
 
 See [DISCLAIMER.md](DISCLAIMER.md).
