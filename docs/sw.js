@@ -5,16 +5,18 @@
 // When you add or remove a page, update PAGES. A path here that does not exist stops the worker
 // from installing. Content edits need no change: saved copies are replaced on each visit.
 const PREFIX = "focus-ecosystem-";
-const CACHE = PREFIX + "v1";
+const CACHE = PREFIX + "v2";
 const NETWORK_WAIT_MS = 2000;
 
 const PAGES = [
   "./",
   "focus-index.html",
+  "focus-columns.html",
   "focus-landscape.html",
   "FOCUS-Readiness-Landscape.html",
   "index.md",
   "focus-index.md",
+  "data/columns.json",
   "design/bf.css",
   "design/bf.js",
   "assets/agent-toggle.js",

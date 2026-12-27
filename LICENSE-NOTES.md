@@ -5,6 +5,8 @@ Two licenses apply to this repo.
 - MIT: code, scripts, and HTML/JS tools.
 - CC BY 4.0: written documentation.
 
+`docs/data/columns.json` holds column definitions from the [FOCUS specification](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec), copyright Joint Development Foundation Projects, LLC, FinOps Open Cost and Usage Specification (FOCUS) Series and its contributors, under CC BY 4.0. `scripts/build_columns.py` converts them from Markdown to HTML and removes links to other parts of the specification. The wording is unchanged.
+
 A file that states its own license follows that license. The MIT text is in `LICENSE`, and the full CC BY 4.0 legal code is in `LICENSE-DOCS`.
 
 ## MIT License
