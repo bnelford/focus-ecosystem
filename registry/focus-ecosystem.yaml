@@ -43,7 +43,7 @@ entries:
     category: spec
     kind: doc
     url: https://focus.finops.org/docs/specification/v1-5/
-    description: Latest published release. 150 columns, 6 datasets.
+    description: Latest published release. 150 columns, 5 datasets.
     owner: FOCUS Project
     status: active
     verified: 2026-12-11
@@ -52,7 +52,7 @@ entries:
     category: spec
     kind: doc
     url: https://focus.finops.org/docs/specification/v1-4/
-    description: 123 columns, 5 datasets.
+    description: 123 columns, 4 datasets.
     owner: FOCUS Project
     status: active
     verified: 2026-11-20
@@ -61,7 +61,7 @@ entries:
     category: spec
     kind: doc
     url: https://focus.finops.org/docs/specification/v1-3/
-    description: 78 columns, 3 datasets.
+    description: 78 columns, 2 datasets.
     owner: FOCUS Project
     status: active
     verified: 2026-11-20
