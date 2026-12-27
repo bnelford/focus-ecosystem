@@ -94,7 +94,7 @@
     <div class="bf-wrap">
       <form class="cols-controls" role="search" id="controls">
         <div class="bf-field"><label for="q">Search</label>
-          <input class="bf-input" id="q" type="search" placeholder="Try credit, amortized, or tax" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"></div>
+          <input class="bf-input" id="q" type="search" placeholder="Try spot, savings plan, or tax" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"></div>
         <div class="bf-field"><label for="ds">Dataset</label>
           <select class="bf-select" id="ds"><option value="">All datasets</option></select></div>
         <div class="bf-field"><label for="level">Feature level</label>
@@ -103,7 +103,7 @@
       <p class="cols-status" id="status" role="status">Loading columns…</p>
       <ul class="cols-list" id="list"></ul>
       <noscript><p>Search needs JavaScript. The official <a href="https://focus.finops.org/docs/column-library/">Column Library</a> lists every column.</p></noscript>
-      <p class="cols-note">Column definitions are from the <a href="https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec">FOCUS specification</a>, copyright Joint Development Foundation Projects, LLC, FOCUS Series and its contributors, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The wording is unchanged. The layout is, and links to other parts of the specification are removed. The same data is available as <a href="data/columns.json">JSON</a>.</p>
+      <p class="cols-note">Column definitions are from the <a href="https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec">FOCUS specification</a>, copyright Joint Development Foundation Projects, LLC, FOCUS Series and its contributors, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The wording is unchanged. The layout is, and links to other parts of the specification are removed. The same data is available as <a href="data/columns.json">JSON</a>. Results marked “Everyday term” come from an unofficial <a href="data/column-synonyms.json">list of synonyms</a>, not from the specification.</p>
     </div>
   </section>
 </main>
@@ -131,7 +131,7 @@
     ["since", "Introduced"]];
   const $ = (id) => document.getElementById(id);
   const list = $("list"), status = $("status"), q = $("q"), ds = $("ds"), level = $("level");
-  let columns = [], datasets = new Map();
+  let columns = [], datasets = new Map(), synonyms = [];
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -154,7 +154,10 @@
     const sections = col.body.map(([name, html]) => {
       const dom = parse(html);
       if (/^(Allowed|Recommended) Values$/.test(name)) {
-        dom.querySelectorAll("tbody tr").forEach((tr) => values.push(tr.cells[0].textContent));
+        // The values are in the column headed with this column's name, which is not always the first.
+        const heads = [...dom.querySelectorAll("th")].map((th) => th.textContent.trim());
+        const at = Math.max(0, heads.indexOf(col.name));
+        dom.querySelectorAll("tbody tr").forEach((tr) => values.push(tr.cells[at].textContent));
       }
       // Without separators, the last word of one block would run into the first word of the next.
       dom.querySelectorAll("p, li, td, th, pre, h5, h6").forEach((n) => n.append(" "));
@@ -169,11 +172,32 @@
     .map((w) => (w.length > 3 && /[^s]s$/.test(w) ? w.slice(0, -1) : w));
   const startsWord = (term) => new RegExp("(^|[^a-z0-9])" + term);
 
+  // Everyday terms, such as "spot", that the specification words differently. A term counts only when
+  // all of its words are in the search, whole and in order.
+  function findSynonyms(terms) {
+    const found = [];
+    for (const group of synonyms) {
+      for (const term of group.terms) {
+        const w = words(term);
+        const at = terms.findIndex((_, i) => w.every((word, n) => terms[i + n] === word));
+        if (at >= 0) found.push({ ...group, term, from: at, to: at + w.length });
+      }
+    }
+    return found.sort((a, b) => (b.to - b.from) - (a.to - a.from));  // the most specific term wins
+  }
+
   // Every term must match somewhere. The best place each one matches decides the order.
-  function match(entry, terms, phrase) {
+  function match(entry, terms, phrase, everyday) {
+    const syn = everyday.find((s) => s.columns.includes(entry.col.id) && (!s.value || entry.values.includes(s.value)));
     let score = 0, best = 0, hint = "";
     if (phrase && (entry.id === phrase.replace(/[^a-z0-9]/g, "") || entry.name === phrase)) score += 1000;
-    for (const term of terms) {
+    for (const [i, term] of terms.entries()) {
+      if (syn && i >= syn.from && i < syn.to) {
+        score += 80;
+        best = 80;
+        hint = "Everyday term: " + syn.term + (syn.value ? ". Look for the value " + syn.value + "." : "");
+        continue;
+      }
       const re = startsWord(term);
       let points = 0, why = "";
       const value = entry.values.find((v) => re.test(v.toLowerCase()));
@@ -237,10 +261,10 @@
   // ---------- Page state, kept in the URL hash so that searches and columns can be linked ----------
 
   function render() {
-    const phrase = q.value.trim().toLowerCase(), terms = words(phrase);
+    const phrase = q.value.trim().toLowerCase(), terms = words(phrase), everyday = findSynonyms(terms);
     const hits = columns
       .filter((e) => (!ds.value || e.col.ds === ds.value) && (!level.value || e.col.level === level.value))
-      .map((e) => match(e, terms, phrase)).filter(Boolean);
+      .map((e) => match(e, terms, phrase, everyday)).filter(Boolean);
     if (terms.length) hits.sort((a, b) => b.score - a.score);  // stable, so ties stay alphabetical
     list.replaceChildren(...hits.map(({ entry, hint }) => {
       if (!entry.el) build(entry);
@@ -289,10 +313,13 @@
   // The skip link and the agent toggle use other hashes and must not reset the search.
   addEventListener("hashchange", () => { if (columns.length && location.hash !== "#main") loadState(); });
 
-  fetch("data/columns.json").then((r) => {
+  const load = (url) => fetch(url).then((r) => {
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
-  }).then((data) => {
+  });
+  // Search still works without the synonyms, so failing to load them is not an error.
+  Promise.all([load("data/columns.json"), load("data/column-synonyms.json").catch(() => [])]).then(([data, syn]) => {
+    synonyms = syn;
     $("ver").textContent = data.version;
     datasets = new Map(data.datasets.map((d) => [d.id, d]));
     data.datasets.forEach((d) => ds.add(new Option(d.name + (d.preview ? " (preview)" : ""), d.id)));

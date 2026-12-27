@@ -1,0 +1,23 @@
+[
+ {"terms": ["spot", "spot instance", "preemptible", "low priority"], "columns": ["PricingCategory"], "value": "Dynamic"},
+ {"terms": ["on demand", "ondemand", "pay as you go", "payg"], "columns": ["PricingCategory"], "value": "Standard"},
+ {"terms": ["reserved instance", "ri", "reservation", "savings plan", "sp", "committed use discount", "cud"], "columns": ["CommitmentDiscountId", "CommitmentDiscountName", "CommitmentDiscountType", "CommitmentDiscountStatus"]},
+ {"terms": ["reserved instance", "ri", "savings plan", "sp", "committed use discount", "cud"], "columns": ["PricingCategory"], "value": "Committed"},
+ {"terms": ["unused reservation", "unused commitment", "unused savings plan"], "columns": ["CommitmentDiscountStatus"], "value": "Unused"},
+ {"terms": ["private pricing", "negotiated rate", "negotiated price", "edp"], "columns": ["ContractedCost", "ContractedUnitPrice"]},
+ {"terms": ["retail price", "retail cost", "public price", "msrp"], "columns": ["ListUnitPrice", "ListCost"]},
+ {"terms": ["amortized cost", "amortised cost", "amortised"], "columns": ["EffectiveCost"]},
+ {"terms": ["unblended cost", "unblended", "cash cost"], "columns": ["BilledCost"]},
+ {"terms": ["payer account", "management account", "billing profile"], "columns": ["BillingAccountId", "BillingAccountName"]},
+ {"terms": ["linked account", "member account", "usage account", "subscription", "project"], "columns": ["SubAccountId", "SubAccountName", "SubAccountType"]},
+ {"terms": ["vat", "gst", "sales tax"], "columns": ["ChargeCategory"], "value": "Tax"},
+ {"terms": ["az"], "columns": ["AvailabilityZone"]},
+ {"terms": ["arn"], "columns": ["ResourceId"]},
+ {"terms": ["label"], "columns": ["Tags"]},
+ {"terms": ["api key"], "columns": ["CredentialId"]},
+ {"terms": ["instance type", "instance size", "vm size", "machine type"], "columns": ["SkuPriceDetails"]},
+ {"terms": ["po", "po number"], "columns": ["PurchaseOrderNumber"]},
+ {"terms": ["net 30", "net 60"], "columns": ["PaymentTerms"]},
+ {"terms": ["shared cost"], "columns": ["AllocatedMethodId", "AllocatedMethodDetails", "AllocatedResourceId", "AllocatedResourceName", "AllocatedTags"]},
+ {"terms": ["provider name", "vendor"], "columns": ["ServiceProviderName", "HostProviderName", "InvoiceIssuerName"]}
+]
