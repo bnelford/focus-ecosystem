@@ -20,3 +20,5 @@ One unofficial index of everything around the FinOps Open Cost and Usage Specifi
 - [focus-gap-analyses](https://bnelford.github.io/focus-gap-analyses/): readiness scorecard and community gap analyses of data generators.
 - [focus-tools](https://bnelford.github.io/focus-tools/): community schema maps and reference architectures.
 - [focus-ecosystem on GitHub](https://github.com/bnelford/focus-ecosystem): the YAML registry behind the resource index, and the source for these pages.
+
+**Read it offline on iPhone:** open this page in Safari, tap Share, then Add to Home Screen.

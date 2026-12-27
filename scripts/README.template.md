@@ -2,7 +2,7 @@
 # FOCUS Ecosystem
 
 [![Unofficial community project](https://img.shields.io/badge/unofficial-community%20project-c5f24a?labelColor=0a0a0b)](DISCLAIMER.md)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbnelford.github.io%2Ffocus%2Ffocus-ecosystem%2F&label=site)](https://bnelford.github.io/focus-ecosystem/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbnelford.github.io%2Ffocus-ecosystem%2F&label=site)](https://bnelford.github.io/focus-ecosystem/)
 [![Link check](https://github.com/bnelford/focus-ecosystem/actions/workflows/link-check.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/link-check.yml)
 [![Weekly registry refresh](https://github.com/bnelford/focus-ecosystem/actions/workflows/freshness.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/freshness.yml)
 [![Spec freshness](https://github.com/bnelford/focus-ecosystem/actions/workflows/spec-version-watch.yml/badge.svg)](https://github.com/bnelford/focus-ecosystem/actions/workflows/spec-version-watch.yml)
