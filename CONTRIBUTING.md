@@ -22,3 +22,7 @@ The `providers` list is synced weekly from the [FOCUS provider directory](https:
 ## When the spec ships a release
 
 Update the version line in `scripts/README.template.md`, add the new `spec-site-vX-Y` entry and its PDF if published, and refresh counts in the descriptions. Then run `python3 scripts/build_columns.py vX.Y` to update the column search data. Do not edit `docs/data/columns.json` by hand.
+
+## Column search synonyms
+
+[`docs/data/column-synonyms.json`](docs/data/column-synonyms.json) maps everyday terms, such as "spot", to columns the specification words differently. Add a term only when the specification or its supporting content backs the match. Set `value` when the term means one allowed value. Then run `python3 scripts/build_columns.py`, which checks that every column and value exists.

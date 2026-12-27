@@ -9,7 +9,8 @@ Usage:
     python3 scripts/build_columns.py          # rebuild for the version already in columns.json
     python3 scripts/build_columns.py v1.6     # move to another release tag
 
-Stops with an error if a column does not have the expected sections. Standard library only.
+Stops with an error if a column does not have the expected sections, or if an entry in the hand-kept
+docs/data/column-synonyms.json names a column or value that is not in the release. Standard library only.
 """
 from __future__ import annotations
 
@@ -24,6 +25,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data" / "columns.json"
+SYNONYMS = ROOT / "docs" / "data" / "column-synonyms.json"
 REPO = "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec"
 SITE = "https://focus.finops.org/docs/specification"
 
@@ -250,12 +252,28 @@ def build(tag: str) -> dict:
     }
 
 
+def check_synonyms(columns: list[dict]) -> None:
+    bodies: dict[str, str] = {}
+    for c in columns:
+        bodies[c["id"]] = bodies.get(c["id"], "") + "".join(b for name, b in c["body"] if name == "Allowed Values")
+    problems = []
+    for group in json.loads(SYNONYMS.read_text(encoding="utf-8")):
+        for col in group["columns"]:
+            if col not in bodies:
+                problems.append(f"{group['terms'][0]!r}: there is no column {col}")
+            elif "value" in group and f"<td>{html.escape(group['value'])}</td>" not in bodies[col]:
+                problems.append(f"{group['terms'][0]!r}: {col} does not allow {group['value']!r}")
+    if problems:
+        raise SystemExit("error: fix docs/data/column-synonyms.json:\n  " + "\n  ".join(problems))
+
+
 def main() -> int:
     if len(sys.argv) > 1:
         tag = sys.argv[1]
     else:
         tag = "v" + json.loads(OUT.read_text(encoding="utf-8"))["version"]
     data = build(tag)
+    check_synonyms(data["columns"])
     OUT.parent.mkdir(exist_ok=True)
     # One column per line keeps diffs between releases readable.
     head = {k: v for k, v in data.items() if k != "columns"}
