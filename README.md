@@ -43,9 +43,9 @@ The normative FOCUS specification, its releases, and its source.
 
 | Name | Type | Description | Updated |
 |---|---|---|---|
-| [FOCUS Specification v1.5 (latest)](https://focus.finops.org/docs/specification/v1-5/) | doc | Latest published release. 150 columns, 6 datasets. | 🟢 2026-12-03 |
-| [FOCUS Specification v1.4](https://focus.finops.org/docs/specification/v1-4/) | doc | 123 columns, 5 datasets. | 🟡 2026-06-04 |
-| [FOCUS Specification v1.3](https://focus.finops.org/docs/specification/v1-3/) | doc | 78 columns, 3 datasets. | 🔴 2025-12-08 |
+| [FOCUS Specification v1.5 (latest)](https://focus.finops.org/docs/specification/v1-5/) | doc | Latest published release. 150 columns, 5 datasets. | 🟢 2026-12-03 |
+| [FOCUS Specification v1.4](https://focus.finops.org/docs/specification/v1-4/) | doc | 123 columns, 4 datasets. | 🟡 2026-06-04 |
+| [FOCUS Specification v1.3](https://focus.finops.org/docs/specification/v1-3/) | doc | 78 columns, 2 datasets. | 🔴 2025-12-08 |
 | [FOCUS Specification v1.2](https://focus.finops.org/docs/specification/v1-2/) | doc | 57 columns. Introduced SaaS and PaaS mappings. | 🔴 2025-05-29 |
 | [FOCUS Specification v1.1](https://focus.finops.org/docs/specification/v1-1/) | doc | 50 columns. | 🔴 2024-11-07 |
 | [FOCUS Specification v1.0](https://focus.finops.org/docs/specification/v1-0/) | doc | First general availability release. 43 columns. | 🔴 2024-06-14 |
